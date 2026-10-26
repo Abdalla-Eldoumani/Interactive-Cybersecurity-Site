@@ -1,31 +1,43 @@
-# Interactive Cybersecurity Site: Overview
+# Interactive Cybersecurity Site
 
-## Project Overview
->The Interactive Cybersecurity Site is an educational platform designed to enhance cybersecurity knowledge through interactive learning. It targets a wide audience, including students, professionals, and anyone interested in understanding cybersecurity concepts. The project combines theoretical lectures with practical quizzes, offering a holistic learning experience.
+A static website for learning beginner cybersecurity topics, built in 2023 as a University of Calgary group project (Group 38). It has short written lectures on four topics and a multiple-choice quiz for each, plus a combined quiz. It is plain HTML, CSS and JavaScript with no build step.
 
-## About Section
->About Page: Provides background information about the project, including its objectives, target audience, and the team behind it. It sets the stage for the educational journey in cybersecurity. [About Page](https://github.com/zpicy69/Interactive-Cybersecurity-Site/blob/main/About/about.html)
+## Contents
 
-## Challenges Section
-- **Cryptography Quiz:** Tests knowledge in cryptography with interactive questions, enhancing understanding of cryptographic principles.
-- **Hashing Quiz:** Focuses on hashing concepts, aiming to deepen the understanding of its applications in cybersecurity.
-- **Malware Quiz:** Educates about different types of malware and their impact, improving awareness of digital threats.
-- **Privacy Quiz:** Addresses the importance of privacy in the digital age, covering data protection and personal digital rights.
-- **Comprehensive Quiz:** A broad assessment covering all aspects of cybersecurity, designed to test overall knowledge.
-- [Challenges Overview](https://github.com/zpicy69/Interactive-Cybersecurity-Site/blob/main/Challenges/challenges.html)
+**Lectures** (`Lectures/`), grouped by topic:
 
-## Lectures Section
-- **Cryptography Lectures:** Cover various encryption methods, including the Caesar Cipher, Monoalphabetic Substitution Cipher, and Polyalphabetic Ciphers.
-- **Hashing Lectures:** Discuss the basics and in-depth aspects of hashing, including its everyday use and technological applications.
-- **Malware Lectures:** Provide insights into malware types and virus detection techniques.
-- **Privacy Lectures:** Explore the concept of privacy, risks associated with digital data, and methods to protect personal privacy.
-- [Lectures Overview](https://github.com/zpicy69/Interactive-Cybersecurity-Site/blob/main/Lectures/topics.html)
+- Cryptography: the Caesar cipher, monoalphabetic substitution ciphers, and polyalphabetic ciphers
+- Hashing: the basics, hashing in more depth, and hashing in everyday use
+- Malware: understanding malware and virus detection
+- Privacy: understanding privacy, privacy risks, and protecting your privacy
 
-## Educational Approach
->The site adopts an interactive and user-friendly approach to learning. It combines theoretical knowledge with practical applications, making complex cybersecurity topics accessible and understandable. The quizzes serve as a self-assessment tool, allowing users to gauge their understanding and reinforce learning.
+**Quizzes** (`Challenges/Quizzes/`): one quiz per topic and a comprehensive quiz across all four. Each topic quiz draws 20 random questions from a bank of about 60, and the comprehensive quiz draws 80 from about 240. Submitting scores your answers and shows the results on a separate page.
 
-## Technical Aspects
->The website is developed using HTML, CSS, and JavaScript, ensuring a responsive and engaging user interface. It's structured to facilitate easy navigation across different topics and interactive elements.
+**About** (`About/`): the project's goals, the team, and a citations page.
 
-## Conclusion
->The Interactive Cybersecurity Site stands out as a comprehensive educational resource in cybersecurity. Its blend of theoretical lectures and practical quizzes caters to a diverse audience, making it an invaluable tool for anyone looking to deepen their understanding of cybersecurity.
+## Run it locally
+
+The pages use root-relative links (`/Lectures/...`) and the quizzes load ES modules, so opening `index.html` straight from disk will not work. Serve the repository root with any static server, for example:
+
+```bash
+python -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
+## Structure
+
+```
+index.html            Home page
+Home/                 Home page styles
+Lectures/             topics.html and one folder per topic with its lecture pages
+Challenges/           challenges.html and Quizzes/<topic>/ (quiz page, questions.js, script.js, results page)
+About/                about.html and Citations/
+images/               Site icon
+```
+
+Quiz questions live in each quiz's `questions.js` as an exported array, so adding a question means adding an entry there.
+
+## Team
+
+Abdalla Eldoumani, Abdullah Khan, Abdu Rahmann Ben Issa, Ahmed Ibrahim Mohamed Seifeldin Hassan, Ahmed Elshabasi, and Talha Warriach.
