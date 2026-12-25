@@ -55,3 +55,8 @@ footer {
     bottom: 0;
     width: 100%;
 }
+
+footer a {
+    color: inherit;
+    margin-left: 12px;
+}
