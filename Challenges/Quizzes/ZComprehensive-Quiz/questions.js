@@ -137,7 +137,7 @@ export const questions = [
     {
         question: "How does the Vigenère Cipher handle the plaintext 'HELLO' with the keyword 'KEY'?",
         options: ["It remains 'HELLO'", "Becomes 'ITSSG'", "Transforms to 'RIJVS'", "Changes to 'KFAJQ'"],
-        answer: "RIJVS"
+        answer: "Transforms to 'RIJVS'"
     },
     {
         question: "Which method is used to break the Vigenère Cipher through keyword length analysis?",
