@@ -2,6 +2,8 @@
 
 A static website for learning beginner cybersecurity topics, built in 2023 as a University of Calgary group project (Group 38). It has short written lectures on four topics and a multiple-choice quiz for each, plus a combined quiz. It is plain HTML, CSS and JavaScript with no build step.
 
+It's live at https://interactive-cybersecurity-site.vercel.app.
+
 ## Contents
 
 **Lectures** (`Lectures/`), grouped by topic:
@@ -40,4 +42,4 @@ Quiz questions live in each quiz's `questions.js` as an exported array, so addin
 
 ## Team
 
-Abdalla Eldoumani, Abdullah Khan, Abdu Rahmann Ben Issa, Ahmed Ibrahim Mohamed Seifeldin Hassan, Ahmed Elshabasi, and Talha Warriach.
+Abdalla Eldoumani, Abdullah Khan, Abdu Rahmann Ben Issa, Ahmed Ibrahim Mohamed Seifeldin Hassan, Ahmed Elshabasi, and Talha Warraich.
