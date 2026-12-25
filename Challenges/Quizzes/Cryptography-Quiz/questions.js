@@ -160,7 +160,7 @@ export const questions = [
         answer: "True"
     },
     {
-        question: "T/F: The Monoalphabetic Substitution Cipher treats uppercase and lowercase lettersdifferently.",
+        question: "T/F: The Monoalphabetic Substitution Cipher treats uppercase and lowercase letters differently.",
         options: ["True", "False"],
         answer: "False"
     },
@@ -180,7 +180,7 @@ export const questions = [
         answer: "True"
     },
     {
-        question: "T/F: A single scrambled alphabet is used for all messages in a MonoalphabeticSubstitution Cipher.",
+        question: "T/F: A single scrambled alphabet is used for all messages in a Monoalphabetic Substitution Cipher.",
         options: ["True", "False"],
         answer: "True"
     },
@@ -190,12 +190,12 @@ export const questions = [
         answer: "True"
     },
     {
-        question: "T/F: In a Monoalphabetic Substitution Cipher, 'A' can be substituted by different letters indifferent parts of the message.",
+        question: "T/F: In a Monoalphabetic Substitution Cipher, 'A' can be substituted by different letters in different parts of the message.",
         options: ["True", "False"],
         answer: "False"
     },
     {
-        question: "T/F: Understanding cryptography is essential for experts only, not for regular digitaltechnology users.",
+        question: "T/F: Understanding cryptography is essential for experts only, not for regular digital technology users.",
         options: ["True", "False"],
         answer: "False"
     },
